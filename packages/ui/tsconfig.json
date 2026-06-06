@@ -1,0 +1,9 @@
+{
+  "extends": "@colekt/config-ts/tsconfig.library.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "outDir": "./dist",
+    "rootDir": "./src"
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}
